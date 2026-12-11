@@ -80,21 +80,67 @@ Beispiele:
 - [ ] Modul 431 schliessen
 - [x] für LB Modul 319 lernen
 
+23.10.2026
+- ich könnte gut für LB lernen können. Ich habe leider nicht geschafft alle Aufgaben von dem Modul 431 zuschliessen, weil es zu viel war, muss deshalb während der Wochende weiter machen. Ich könnte den Modul 319 aber schliessen können.
+
 30.10.2026
 - [x] Modul 319 & 431 repetieren
 - [x] Alle alte Dateien löschen
 - [ ] Projekt überlegen und PAP erstellen
 - [ ] anfangen mit den Projekt
 
+30.10.2026
+- Ich habe geschafft dinge von den Modul 319 und 431 zu reptieren. Aber ich habe mehr zeit an repetieren gebracht statt mit neue Projekt anzufangen. ich habe schon überlegt was für Projekt ich machen möchte, ich bin halt nicht ganz fertig geworden mit dem PAP.
+
+
 06.11.2026
 - [X] Modul 162 weiter machen und fertig werden HZ 1 und 1721 Qualität
 - [X] Projekt 11. PAP erledigen
 - [ ] Neue Projekt überlegen und mit PAP anfangen
 
+06.11.2026
+- Habe paar Aufgaben von Modul 162 erledigt. Ich wurde auch mit dem PAP fertig.
+ Ich habe paar ideen gesammelt was für Projekte ich machen sollte.
+
 13.11.2026
-- [ ]
-- [ ]
-- [ ]
+- [x] Modul 162 weiter machen
+- [x] Projekt weiter
+- [ ] Neue Projekt anfangen
+
+- 
+
+20.11.2026
+- [x] Modul 162 nachholen (1721 bis 1732)
+- [ ] Franz quiz Projekt machen weiter mit fragen erstellen und quiz laden programmieren
+- [ ] Neues Projekt anfangen
+
+- Habe paar Aufgaben von Modul 162 fertig geschafft
+
+
+27.11.2026
+- [x] Franz Quiz Projekt fertig werden
+- [x] Präsentation anfangen und fertig werden
+- [x] Bible Spiel Projekt anfangen
+
+- Wir wurden fertig mit Franz Quiz Projekt und mit Präsentation. Bible Spiel habe ich angefangen um Ideen zu sammeln
+
+04.12.2026
+- [ ] Modul 162 weiter machen
+- [ ] Eportofolie anfangen Modul 162
+- [x] Anfangen mit Bibel Spiel Projekt 
+
+- Bibel Spiel wurde gestartet. aufgehört mit Kapitel 2, nächstes mal weitermachen. 
+Modul 162 rest gearbeitet, die anderen noch weiter lösen. EPortofolie auch noch weiter machen
+
+
+11.12.2026
+- [ ] Modul 162 lernen für LB
+- [ ] E-Portfolie machen zum Modul 162
+- [x] Bibel Spiel Projekt weiter machen
+
+- Bibel Spiel wurde weiter gearbeitet, die anderen haben ich leider nicht gemacht weil diese Projekt interessant wr
+
+
 
 #### Tagesreflexion
 <!--
@@ -103,21 +149,6 @@ und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
-
-23.10.2026
-- ich könnte gut für LB lernen können. Ich habe leider nicht geschafft alle Aufgaben von dem Modul 431 zuschliessen, weil es zu viel war, muss deshalb während der Wochende weiter machen. Ich könnte den Modul 319 aber schliessen können.
-
-30.10.2026
-- Ich habe geschafft dinge von den Modul 319 und 431 zu reptieren. Aber ich habe mehr zeit an repetieren gebracht statt mit neue Projekt anzufangen. ich habe schon überlegt was für Projekt ich machen möchte, ich bin halt nicht ganz fertig geworden mit dem PAP.
-
-06.11.2026
-- Habe paar Aufgaben von Modul 162 erledigt. Ich wurde auch mit dem PAP fertig.
- Ich habe paar ideen gesammelt was für Projekte ich machen sollte.
-
-13.11.2026
-- .....
-
-
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
@@ -132,4 +163,3 @@ Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
 ...Ihr Text...
-
